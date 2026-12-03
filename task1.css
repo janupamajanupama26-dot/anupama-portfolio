@@ -1,20 +1,15 @@
-/* Universal Styling */
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
 
 body {
     background-color: #071421;
     color: white;
     font-family: Arial, sans-serif;
 }
-
-/* Navigation */
 
 nav {
     display: flex;
@@ -23,7 +18,7 @@ nav {
     padding: 20px 8%;
     background-color: #102334;
 }
-/* Hero Section */
+
 
 #home {
     display: flex;
@@ -32,8 +27,6 @@ nav {
     padding: 80px 8%;
     min-height: 80vh;
 }
-
-/* Hero Content */
 
 .hero-content {
     max-width: 550px;
@@ -57,7 +50,6 @@ nav {
     color: #20D6C2;
     margin-bottom: 20px;
 }
-/* Profile Card */
 
 .profile-card {
     background-color: #102334;
@@ -79,7 +71,6 @@ nav {
     color: #A5B4C3;
     margin: 12px 0;
 }
-/* Hero Button */
 
 .hero-content button {
     background-color: #20D6C2;
@@ -97,15 +88,12 @@ nav {
     transform: translateY(-3px);
     transition: 0.3s;
 }
-/* Logo */
 
 .logo {
     color: #20D6C2;
     font-size: 28px;
     font-weight: bold;
 }
-
-/* Navigation Links */
 
 .nav-links {
     display: flex;
@@ -117,7 +105,6 @@ nav {
     color: white;
     font-size: 16px;
 }
-/* About Section */
 #about {
     padding: 70px 8%;
     background-color: #102334;
@@ -137,7 +124,6 @@ nav {
     max-width: 800px;
     margin: auto;
 }
-/* Skills Section */
 #skills {
     padding: 70px 8%;
     text-align: center;
@@ -164,13 +150,10 @@ nav {
     border: 1px solid #20D6C2;
     border-radius: 10px;
 }
-
-/* Contact Section */
 #contact {
     padding: 70px 8%;
     text-align: center;
 }
-/* Projects Section */
 #projects {
     padding: 70px 8%;
     background-color: #102334;
@@ -244,7 +227,6 @@ nav {
     color: #071421;
     transition: 0.3s;
 }
-/* Footer */
 footer {
     background-color: #102334;
     color: #A5B4C3;
@@ -252,13 +234,10 @@ footer {
     padding: 20px;
     font-size: 14px;
 }
-
-/* Navigation Hover Effect */
 .nav-links a:hover {
     color: #20D6C2;
     transition: 0.3s;
 }
-/* Responsive Design */
 @media (max-width: 768px) {
 
     nav {
@@ -288,7 +267,6 @@ footer {
         max-width: 300px;
     }
 }
-/* Back to Top Button */
 #topButton {
     position: fixed;
     bottom: 25px;
