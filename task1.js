@@ -6,7 +6,6 @@ workButton.addEventListener("click", function() {
         behavior: "smooth"
     });
 });
-// Typing Animation
 const typingElement = document.querySelector("#typing-text");
 
 const roles = [
@@ -48,10 +47,8 @@ function typeEffect() {
 }
 
 typeEffect();
-// Back to Top Button
 const topButton = document.querySelector("#topButton");
 
-// Show button when scrolling
 window.addEventListener("scroll", function() {
 
     if (window.scrollY > 300) {
@@ -62,8 +59,6 @@ window.addEventListener("scroll", function() {
     }
 
 });
-
-// Scroll to top when clicked
 topButton.addEventListener("click", function() {
 
     window.scrollTo({
@@ -72,7 +67,6 @@ topButton.addEventListener("click", function() {
     });
 
 });
-// Dynamic Copyright Year
 const year = document.querySelector("#currentYear");
 
 year.textContent = new Date().getFullYear();
